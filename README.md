@@ -154,3 +154,7 @@ com.ecommerce.orders
 - Samoylov, N. (2018). *Introduction to programming: Learn to program in Java with data structures, algorithms, and logic*. Packt Publishing.
 - Packages in Java. (n.d.). Board Infinity. https://www.boardinfinity.com/blog/packages-in-java/
 
+
+## Repository hygiene
+
+Compile from source rather than relying on checked-in `.class` files. This is an academic console application, not a deployed commerce platform. The documented example output has not been independently rerun during this documentation review.
